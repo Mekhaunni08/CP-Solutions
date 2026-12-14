@@ -43,15 +43,6 @@ Solutions from the CSES Problem Set, organized by section.
 | — | 0 |
 
 
-## CodeChef
-
-Solutions organized by difficulty rating.
-
-**Solved: 2**
-
-| Difficulty | Solved |
-| --- | --- |
-| [Unrated](./codechef/Unrated) | 2 |
 
 
 ## GeeksforGeeks
